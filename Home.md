@@ -32,6 +32,10 @@ Your Adjacency Matrix should look like Adjacency_Matrix_Example.xlsx which can b
 
 Save your adjacency matrix in a directory and then copy the directory path into the code, where the file location is required. 
 
+## PyFCM Download
+
+Download the full package from [here](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). 
+
 **PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
 
 Email: payamaminpor@gmail.com & aminpour@msu.edu
