@@ -1,0 +1,37 @@
+Welcome to the PyFCM wiki!
+
+<img src="http://i67.tinypic.com/2n18dc5.png">
+
+
+# PyFCM (Python for Fuzzy Cognitive Mapping)
+
+
+## Before we get started...
+
+PyFCM is a set of Python scripts with .py extension. To run PyFCM you need to first install Python 3.
+## Install Python3.
+Download the Anaconda Python3 installer from https://www.anaconda.com/download/ the one called Python 3.x 64-bit, unless you know you need something else.
+Run the installer and...
+All defaults are okay.
+
+## FCM generators
+You can build a graphical FCM using Mental Modeler online tool. 
+
+<img src="http://i67.tinypic.com/2qsuz61.png">
+
+1. Go to http://www.mentalmodeler.org/ 
+2. From the top toolbar select "SOFTWARE"
+3. Click on "Use the online Mental Modeler Suite, including the Scenario tool (password required)"
+4. Username and Password are both "mentalmodeler"
+
+After building your FCM, click on "Export XLS".
+
+An excel file will be downloaded to your computer. Open the excel file and replace the blank cells with zeros.
+
+Your Adjacency Matrix should look like Adjacency_Matrix_Example.xlsx which can be fined in the package.
+
+Save your adjacency matrix in a directory and then copy the directory path into the code, where the file location is required. 
+
+**PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
+
+Email: payamaminpor@gmail.com & aminpour@msu.edu
