@@ -14,8 +14,9 @@ Download the Anaconda Python3 installer from https://www.anaconda.com/download/ 
 Run the installer and...
 All defaults are okay.
 
-## FCM generators
-You can build a graphical FCM using Mental Modeler online tool. 
+## Generate your FCMs
+
+You can build a graphical FCM using "Mental Modeler" online tool (recommended). However, there are other tools for building FCMs. We only need the excel format of adjacency matrix of each FCM, and "Mental Modeler" makes it easier to export graphical models to adjacency matrices in excel format.  
 
 <img src="http://i67.tinypic.com/2qsuz61.png">
 
@@ -34,7 +35,8 @@ Save your adjacency matrix in a directory and then copy the directory path into 
 
 ## PyFCM Download
 
-Download the full package from [here](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). 
+Download the full package from [**here**](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). 
+
 
 **PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
 
