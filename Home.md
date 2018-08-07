@@ -35,7 +35,18 @@ Save your adjacency matrix in a directory and then copy the directory path into 
 
 ## Download PyFCM
 
-Download the full package from [**here**](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). In addition, you would be able to run PyFCM through command line (see instruction for running through command line from [here](https://github.com/payamaminpour/PyFCM/wiki/Run-PyFCM-trough-Command-Line)). 
+In order to use PyFCM, you must first download the code from GitHub. You will simply be downloading the git repository. 
+1. Go to the GitHub page for PyFCM: https://github.com/payamaminpour/PyFCM
+2. Click on the button labeled "Clone or download" on the right side of the screen.
+3. A drop-down menu will appear-- click on "Download ZIP"
+4. This automatically downloads a compressed version of all of the PyFCM code.
+5. When the download is complete, open it.
+6. Once you open the download, you should see a single folder called "PyFCM-master". Drag this folder to your desktop (or where ever you would like to keep PyFCM on your computer.)
+7. Open the "PyFCM-master",and un-zip the "Codes" folder. 
+
+There are several folders in the Codes: (Aggregation_FCMs, Clustering_FCMs, Scenario_Analysis, Sensitivity_Analysis, Uncertainty_Analysis). Pick the needed one and open its script (not the __init__.py) using your Python 3 development environment (e.g. Spyder Python). 
+
+In addition, you would be able to run PyFCM through command line (see instruction for running PyFCM on command line from [here](https://github.com/payamaminpour/PyFCM/wiki/Run-PyFCM-trough-Command-Line)). 
 
 
 **PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
