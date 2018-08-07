@@ -35,7 +35,7 @@ Save your adjacency matrix in a directory and then copy the directory path into 
 
 ## Download PyFCM
 
-Download the full package from [**here**](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). In addition, you would be able to run PyFCM through command line (see instruction for running through command line from here. 
+Download the full package from [**here**](https://github.com/payamaminpour/PyFCM ) and open each script using your Python 3 development environment (e.g. Spyder Python). In addition, you would be able to run PyFCM through command line (see instruction for running through command line from here). 
 
 
 **PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
