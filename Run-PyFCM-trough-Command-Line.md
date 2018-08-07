@@ -37,7 +37,7 @@ In order to use PyFCM, you must first download the code from GitHub. You will si
 
 * Navigate to one of the PyFCM available packages (Aggregation_FCMs, Clustering_FCMs, Scenario_Analysis, Sensitivity_Analysis, Uncertainty_Analysis). For example, if you want to do Scenario_Analysis, you have to type:
 
-`cd FCM_Scenario_Analysis`
+`cd Scenario_Analysis`
 
 * to run the package, type:
 
