@@ -1,4 +1,4 @@
-Welcome to the PyFCM wiki!
+**Welcome to the PyFCM wiki!**
 
 <img src="http://i67.tinypic.com/2n18dc5.png">
 
