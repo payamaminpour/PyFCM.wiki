@@ -46,7 +46,7 @@ In order to use PyFCM, you must first download the code from GitHub. You will si
 
 There are several folders in the Codes: (Aggregation_FCMs, Clustering_FCMs, Scenario_Analysis, Sensitivity_Analysis, Uncertainty_Analysis). Pick the needed one and open its script (not the __init__.py) using your Python 3 development environment (e.g. Spyder Python). 
 
-In addition, you would be able to run PyFCM through command line (see instruction for running PyFCM on command line from [here](https://github.com/payamaminpour/PyFCM/wiki/Run-PyFCM-trough-Command-Line)). 
+In addition, you would be able to run PyFCM through command line (see instruction for running PyFCM on command line from [here](https://github.com/payamaminpour/PyFCM/wiki/Run-PyFCM-on-the-Command-Line)). 
 
 
 **PyFCM is lead by Payam Aminpour. Click [here](https://www.canr.msu.edu/people/payam-aminpour) to visit his profile.**
