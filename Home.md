@@ -29,7 +29,7 @@ After building your FCM, click on "Export XLS".
 
 An excel file will be downloaded to your computer. Open the excel file and replace the blank cells with zeros.
 
-Your Adjacency Matrix should look like Adjacency_Matrix_Example.xlsx which can be fined in the package.
+Your Adjacency Matrix should look like Adjacency_Matrix_Example.xlsx which can be found in the package.
 
 Save your adjacency matrix in a directory and then copy the directory path into the code, where the file location is required. 
 
