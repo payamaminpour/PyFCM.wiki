@@ -43,7 +43,7 @@ In order to use PyFCM, you must first download the code from GitHub. You will si
 
 `python Scenario_Analysis.py`
 
-***Go ahead and ask the questions to get the results*** 
+***Go ahead and answer the questions to get the results*** 
 
 
 
