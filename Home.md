@@ -5,6 +5,7 @@
 
 # PyFCM (Python for Fuzzy Cognitive Mapping)
 
+Mental models about complex systems can be elicited and represented as Fuzzy Cognitive Maps (FCM). These can be analyzed with regard to structure and dynamic behavior of the system. Moreover, FCMs (i.e. mental models) from individuals can be aggregated into a larger FCM that represents the collective knowledge of all contributors and thus provide a tool for "wisdom of Crowds" effect. 
 
 ## Before we get started...
 
