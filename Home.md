@@ -1,6 +1,6 @@
 **Welcome to the PyFCM wiki!**
 
-<img src="http://i67.tinypic.com/2n18dc5.png">
+<img src="https://www.photobox.co.uk/my/photo/full?photo_id=502027227794.png">
 
 
 # PyFCM (Python for Fuzzy Cognitive Mapping)
