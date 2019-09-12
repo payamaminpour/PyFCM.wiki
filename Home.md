@@ -19,7 +19,7 @@ All defaults are okay.
 
 You can build a graphical FCM using "Mental Modeler" online tool (recommended). However, there are other tools for building FCMs. We only need the excel format of adjacency matrix of each FCM, and "Mental Modeler" makes it easier to export graphical models to adjacency matrices in excel format.  
 
-<img src="http://i67.tinypic.com/2qsuz61.png">
+<img src="http://www.mentalmodeler.org/img/model-image.png">
 
 1. Go to http://www.mentalmodeler.org/ 
 2. From the top toolbar select "SOFTWARE"
